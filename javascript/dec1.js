@@ -7,3 +7,4 @@
         };
   typeof(student.age);
   console.log(student.course);
+
