@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kids Learning World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Kids Learning World</h1>
+    <p>Choose a vehicle and learn its colours!</p>
+
+    <h2>Select a Vehicle</h2>
+
+    <div class="vehicles">
+        <button onclick="selectVehicle('car')">Car</button>
+        <button onclick="selectVehicle('bus')">Bus</button>
+        <button onclick="selectVehicle('bike')">Bike</button>
+        <button onclick="selectVehicle('train')">Train</button>
+        <button onclick="selectVehicle('plane')">Plane</button>
+    </div>
+
+    <div class="display">
+        <h2 id="vehicleName">Choose a Vehicle!</h2>
+
+        <div id="vehicleImage">
+            🚗
+        </div>
+
+        <h2 id="colorName">Choose a Colour!</h2>
+    </div>
+
+    <h2>🎨 Select a Colour</h2>
+
+    <div class="colors">
+        <button class="red" onclick="changeColor('red', 'Red')"></button>
+        <button class="blue" onclick="changeColor('blue', 'Blue')"></button>
+        <button class="green" onclick="changeColor('green', 'Green')"></button>
+        <button class="yellow" onclick="changeColor('yellow', 'Yellow')"></button>
+        <button class="orange" onclick="changeColor('orange', 'Orange')"></button>
+        <button class="purple" onclick="changeColor('purple', 'Purple')"></button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
